@@ -675,12 +675,13 @@ var UBE_CONFIG = {
       consentement_marketing: data.consentement_marketing || '',
       source: data.source || CONFIG.source,
       categorie: data.categorie || '',
+      coordonnee: data.coordonnee || '1',
       website: ''
     };
     ['user', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term',
       'utm_id', 'utm_category', 'utm_user', 'ltm_source', 'ltm_category', 'ltm_typ',
-      'ltm_user', 'gclid', 'msclkid', 'fbclid', 'page_url', 'page_referrer',
-      'user_agent', 'langue'].forEach(function (key) {
+      'ltm_user', 'gclid', 'gbraid', 'wbraid', 'msclkid', 'fbclid', 'ttclid',
+      'page_url', 'page_referrer', 'user_agent', 'langue'].forEach(function (key) {
       if (data[key]) sheetData[key] = data[key];
     });
     return sheetData;
