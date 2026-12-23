@@ -24,7 +24,7 @@ var UBE_CONFIG = {
   leadApiCredentials: 'omit',
   googleScriptUrl: 'https://script.google.com/macros/s/AKfycbwrbyCb9-cAmIRPGNvnb-aM-CkhQAerrkfP3_HSw-ewmThxsn4vbZt5daaq2aOnL01a1w/exec',
   sheetTimeoutMs: 15000,
-  formId: 'a13749586307084i',          // a confirmer/enregistrer cote CRM
+  formId: 'a13749586307085i',          // V2 (+1 vs V1 a13749586307084i) : a enregistrer cote CRM
   formName: 'voiture-professionnel-form-ubepro',
   source: '',   // source de secours sans campagne
   microField: '',  // champ radio auto-entrepreneur ('' = aucun)
